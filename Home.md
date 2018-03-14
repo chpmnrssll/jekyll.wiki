@@ -1,4 +1,2 @@
-### Welcome to the wiki for my portfolio site!
-
-##### Info
+## Welcome to the wiki
 - [About](https://chpmnrssll.github.io/about/)
